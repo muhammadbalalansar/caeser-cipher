@@ -47,7 +47,7 @@ caesar-cipher encrypt "HELLO WORLD" --key 3
 | `caesar-cipher encrypt` | Encrypt plaintext using a specified shift key |
 | `caesar-cipher decrypt` | Decrypt ciphertext back to plaintext with the original key |
 | `caesar-cipher crack`| Brute-force all 26 shifts with frequency analysis ranking |
-
+    
 ## Learn     
     
 This project includes step-by-step learning materials covering security theory, architecture, and   implementation. 
