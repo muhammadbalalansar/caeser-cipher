@@ -27,7 +27,7 @@
 - Brute-force crack unknown ciphertext by testing all 26 shifts
 - Frequency analysis Does* identify the most likely plaintext
 - Clean  Rich terminal output with colored tables
-
+   
 ## *Quick Start*
 
 ```bash
