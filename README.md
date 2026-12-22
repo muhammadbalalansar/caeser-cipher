@@ -49,7 +49,7 @@ caesar-cipher encrypt "HELLO WORLD" --key 3
 | `caesar-cipher crack`| Brute-force all 26 shifts with frequency analysis ranking |
 
 ## Learn     
-
+    
 This project includes step-by-step learning materials covering security theory, architecture, and   implementation. 
            
 | Module | Topic |
